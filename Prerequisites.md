@@ -10,3 +10,6 @@
 * Jetbrains Rider: also a very solid IDE. I have not personally tried it but I know from various sources that it is pretty good.
 * Visual Studio Code: This is more an text editor for Py, HTML, XML and lots more. But I've heard it also can compile c# libraries.
 * There's lots more out there, so just choose the one you like the most.
+
+# [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-developer-pack-offline-installer)
+## We'll need this in order to actually make this executable for LSPDFR/RPH in GTA V

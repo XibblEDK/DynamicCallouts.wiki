@@ -5,7 +5,7 @@
 * The Main Class is used as the Callout Package's heart. Where all the other things is put to work.
 
 ## Rename Class1.cs to Main.cs
-> To do that Right Click on "Class1.cs" (Found on the right side in the Solution Explorer), then click on "Rename".
+To do that Right Click on "Class1.cs" (Found on the right side in the Solution Explorer), then click on "Rename".
 
 ## Coding the Main Class
 Our Main.cs is how we'll tell LSPDFR to load our callouts and load the player's settings etc.
